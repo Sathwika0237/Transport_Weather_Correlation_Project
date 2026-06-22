@@ -1,0 +1,14 @@
+Data Sources and Citations
+==========================
+
+1. DB Train Rides Dataset
+   - Source: Kaggle
+   - Dataset Name: DBtrainrides
+   - URL: https://www.kaggle.com
+   - Accessed: June 2026
+
+2. Weather Data - Hamburg Fuhlsbüttel (Station ID: 01975)
+   - Source: Deutscher Wetterdienst (DWD), Climate Data Center (CDC)
+   - File: produkt_klima_tag_19360101_20251231_01975.txt
+   - URL: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/
+   - Accessed: June 2026

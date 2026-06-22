@@ -1,0 +1,29 @@
+AI Tool Used: Claude (Anthropic)
+Purpose: Project guidance and code generation
+
+Prompts Used:
+=============
+
+1. "suggest a topic/domain for the project"
+   - Used to decide on Hamburg Transport & Weather Analysis
+
+2. "how to find hamburg station in DWD data"
+   - Used to identify correct weather station (01975)
+
+3. "write code to clean and filter train and weather data"
+   - Used to generate Silver layer cleaning code
+
+4. "write code to aggregate delay statistics by train line"
+   - Used to generate Gold layer business objective 1 code
+
+5. "write code to join weather and delay data by date"
+   - Used to generate Gold layer business objective 2 code
+
+6. "write code to create matplotlib visualizations"
+   - Used to generate dashboard charts code
+
+7. "fix column name errors in DWD weather data"
+   - Used to fix DELTA_INVALID_CHARACTERS error
+
+8. "fix date overlap issue between train and weather data"
+    - Used to identify and fix the join returning 0 rows
